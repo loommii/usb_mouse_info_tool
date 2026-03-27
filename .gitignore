@@ -1,0 +1,40 @@
+# ESP-IDF 项目 Git 忽略文件
+
+# 构建目录
+build/
+managed_components/
+
+# SDK 配置
+sdkconfig
+sdkconfig.old
+sdkconfig.defaults.old
+
+# 编译产物
+*.o
+*.a
+*.elf
+*.bin
+*.map
+*.exe
+
+# 临时文件
+*.log
+*.tmp
+*.swp
+*~
+
+# IDE 配置
+.vscode/
+.settings/
+.project
+.cproject
+
+# 测试和调试
+*.pyc
+__pycache__/
+
+# 文档生成
+docs/_build/
+
+# 依赖锁（可选，建议保留）
+# dependencies.lock
