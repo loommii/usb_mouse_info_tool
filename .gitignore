@@ -38,3 +38,5 @@ docs/_build/
 
 # 依赖锁（可选，建议保留）
 # dependencies.lock
+
+BUG/

@@ -10,3 +10,8 @@ CONFIG_LOG_DEFAULT_LEVEL=3
 
 # 分区表
 CONFIG_PARTITION_TABLE_SINGLE_APP_LARGE=y
+
+# =====================
+# 修复栈溢出 - 增加 main_task 栈大小到 8KB
+# =====================
+CONFIG_ESP_MAIN_TASK_STACK_SIZE=8192
